@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://claude.ai/artifact/HCKEDCfRBymaKJLqm1nJGL",
+      "permanent": false
+    }
+  ]
+}
